@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akan-Name-Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <main class="card">
+    <h1>🌍 Akan Name Generator</h1>
+    <p class="tagline">
+      Discover your traditional Ghanaian name based on your birth date.
+    </p>
+
+    <form id="akanForm">
+      <div class="row">
+        <input type="number" id="day" placeholder="Day (DD)" />
+        <input type="number" id="month" placeholder="Month (MM)" />
+      </div>
+
+      <input type="number" id="year" placeholder="Year (YYYY)" />
+
+      <div class="gender">
+        <label><input type="radio" name="gender" value="male"> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+      </div>
+
+      <button type="submit">Reveal My Akan Name ✨</button>
+    </form>
+
+    <section id="result"></section>
+  </main>
+
+  <script src="script.js"></script>
+
+
+</body>
+</html>
