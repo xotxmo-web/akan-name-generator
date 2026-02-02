@@ -7,7 +7,7 @@ Timothy Munene
 This is a web application that calculates the day of the week a user was born and assigns them an Akan name based on their gender. Akan names originate from Ghanaian culture and are traditionally given according to the day of birth.
 
 ## Live Site
-
+https://xotxmo-web.github.io/akan-name-generator/
 
 ## Setup Instructions
 1. Clone the repository
@@ -35,6 +35,9 @@ This is a web application that calculates the day of the week a user was born an
 contact: 074323432
 Email: xo.txmo@gmail.com
 
+
+
 ## License
 MIT License  
 Copyright (c) 2026 Timothy Munene
+
